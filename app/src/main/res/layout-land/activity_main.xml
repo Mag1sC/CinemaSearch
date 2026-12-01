@@ -15,7 +15,7 @@
         app:layout_constraintGuide_percent="0.6" />
 
     <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/top_bar"
+        android:id="@+id/top_nav"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="@color/color_navigation_bars"
@@ -28,7 +28,7 @@
         app:titleTextColor="@color/color_accent" />
 
     <com.google.android.material.navigationrail.NavigationRailView
-        android:id="@+id/bottom_bar"
+        android:id="@+id/bottom_nav"
         android:layout_width="wrap_content"
         android:layout_height="0dp"
         android:background="@color/color_navigation_bars"
@@ -37,7 +37,7 @@
         app:labelVisibilityMode="labeled"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/top_bar"
+        app:layout_constraintTop_toBottomOf="@id/top_nav"
         app:menu="@menu/menu_bottom_bar"
         app:menuGravity="center" />
 
@@ -49,10 +49,10 @@
         android:layout_marginTop="10dp"
         app:cardCornerRadius="10dp"
         app:cardElevation="8dp"
-        app:layout_constraintBottom_toTopOf="@id/text_view_poster_source"
+        app:layout_constraintBottom_toTopOf="@id/tv_poster_source"
         app:layout_constraintEnd_toStartOf="@id/guideline_posters_bar"
-        app:layout_constraintStart_toEndOf="@id/bottom_bar"
-        app:layout_constraintTop_toBottomOf="@id/top_bar"
+        app:layout_constraintStart_toEndOf="@id/bottom_nav"
+        app:layout_constraintTop_toBottomOf="@id/top_nav"
         app:layout_constraintVertical_chainStyle="packed">
 
         <LinearLayout
@@ -102,7 +102,7 @@
     </androidx.cardview.widget.CardView>
 
     <TextView
-        android:id="@+id/text_view_poster_source"
+        android:id="@+id/tv_poster_source"
         style="@style/TextAppearance.MdcTypographyStyles.Caption"
         android:layout_width="0dp"
         android:layout_height="wrap_content"

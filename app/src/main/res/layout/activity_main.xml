@@ -15,7 +15,7 @@
         app:layout_constraintGuide_percent="0.35" />
 
     <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/top_bar"
+        android:id="@+id/top_nav"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="@color/color_navigation_bars"
@@ -38,7 +38,7 @@
         app:layout_constraintBottom_toTopOf="@id/guideline_posters_bar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/top_bar">
+        app:layout_constraintTop_toBottomOf="@id/top_nav">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -87,21 +87,21 @@
     </androidx.cardview.widget.CardView>
 
     <TextView
-        android:id="@+id/text_view_poster_source"
+        android:id="@+id/tv_poster_source"
         style="@style/TextAppearance.MdcTypographyStyles.Caption"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:autoLink="web"
         android:gravity="center"
         android:linksClickable="true"
-        android:textColor="@color/color_regular_text"
         android:text="@string/info_posters_source"
+        android:textColor="@color/color_regular_text"
         app:layout_constraintEnd_toEndOf="@id/posters_bar"
         app:layout_constraintStart_toStartOf="@id/posters_bar"
         app:layout_constraintTop_toBottomOf="@id/guideline_posters_bar" />
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
-        android:id="@+id/bottom_bar"
+        android:id="@+id/bottom_nav"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="@color/color_navigation_bars"

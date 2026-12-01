@@ -32,13 +32,13 @@ class MainActivity : AppCompatActivity() {
             val systemBars =
                 insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
 
-            binding.topBar.setPadding(0, systemBars.top, 0, 0)
+            binding.topNav.setPadding(0, systemBars.top, 0, 0)
             if (resources.configuration.orientation == Configuration.ORIENTATION_PORTRAIT) {
                 v.setPadding(systemBars.left, 0, systemBars.right, 0)
-                binding.bottomBar.setPadding(0, 0, 0, systemBars.bottom)
+                binding.bottomNav.setPadding(0, 0, 0, systemBars.bottom)
             } else {
                 // В landscape-ориентации bottomBar располагается слева
-                binding.bottomBar.setPadding(systemBars.left, 0, 0, systemBars.bottom)
+                binding.bottomNav.setPadding(systemBars.left, 0, 0, systemBars.bottom)
                 v.setPadding(0, 0, 0, 0)
             }
 
@@ -49,10 +49,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setOnMenuItemClickListeners() {
-        binding.topBar.setOnMenuItemClickListener {
+        binding.topNav.setOnMenuItemClickListener {
             provideMenuItemClick(it)
         }
-        (binding.bottomBar as NavigationBarView).setOnItemSelectedListener {
+        (binding.bottomNav as NavigationBarView).setOnItemSelectedListener {
             provideMenuItemClick(it)
         }
     }
