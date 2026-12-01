@@ -4,12 +4,14 @@ import android.content.res.Configuration
 import android.graphics.Color
 import android.os.Bundle
 import android.view.MenuItem
+import android.view.animation.OvershootInterpolator
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.doOnLayout
 import com.google.android.material.navigation.NavigationBarView
 import com.kazbekov.cinemasearch.databinding.ActivityMainBinding
 
@@ -46,6 +48,10 @@ class MainActivity : AppCompatActivity() {
         }
 
         setOnMenuItemClickListeners()
+        binding.root.doOnLayout {
+            // Вызываем в doOnLayout так как нам нужны рассчитанные значения view
+            animateTopPostersBar()
+        }
     }
 
     private fun setOnMenuItemClickListeners() {
@@ -81,6 +87,30 @@ class MainActivity : AppCompatActivity() {
 
             else -> false
         }
+
+    /**
+     * Анимирует появление верхнего постер бара при создании экрана
+     * */
+    private fun animateTopPostersBar() {
+        // Устанавливаем изначальные значения за пределами экрана
+        binding.postersBar.translationX = -binding.postersBar.right.toFloat()
+        binding.tvPosterSource.translationX = -binding.tvPosterSource.right.toFloat()
+
+        val postersAnim = binding.postersBar.animate()
+            .setDuration(500L)
+            .translationX(0f)
+            .setInterpolator(OvershootInterpolator())
+            .setStartDelay(200L)
+
+        val postersSourceAnim = binding.tvPosterSource.animate()
+            .setDuration(500L)
+            .translationX(0f)
+            .setInterpolator(OvershootInterpolator())
+            .setStartDelay(400L)
+
+        postersAnim.start()
+        postersSourceAnim.start()
+    }
 
 
     private fun makeToast(message: CharSequence) {
