@@ -7,6 +7,10 @@
     <string name="dune3_poster_description">Постер фильма "Дюна 3"</string>
     <string name="jumanji_poster_description">Постер фильма "Джуманджи"</string>
     <string name="river_poster_description">Постер фильма "Река"</string>
+    <string name="agent_007_notimetodie">Постер фильма "Агент 007. Нет времени умирать"</string>
+    <string name="agent_007_dr_no">Постер фильма "Агент 007. Доктор Нет"</string>
+    <string name="agent_007_goldeneye">Постер фильма "Агент 007. Золотой глаз"</string>
+    <string name="agent_007_octopussy">Постер фильма "Агент 007. Осьминожка"</string>
 
     <string name="info_posters_source">Постеры взяты с ресурса https://www.movieposters.com/</string>
 

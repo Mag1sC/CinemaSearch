@@ -8,6 +8,11 @@
     <string name="jumanji_poster_description">Poster for the film "Jumanji"</string>
     <string name="river_poster_description">Poster for the film "River"</string>
     <string name="info_posters_source">The posters are taken from the resource https://www.movieposters.com/</string>
+    <string name="agent_007_notimetodie">Poster for the film "Agent 007. No time to die"</string>
+    <string name="agent_007_dr_no">Poster for the film "Agent 007. Dr.No"</string>
+    <string name="agent_007_goldeneye">Poster for the film "Agent 007. Goldeneye"</string>
+    <string name="agent_007_octopussy">Poster for the film "Agent 007. Octopussy"</string>
+    
     <string name="button_feed">FEED</string>
     <string name="button_my_movies">MY MOVIES</string>
     <string name="button_recommendations">RECOMMENDATIONS</string>
