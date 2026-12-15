@@ -3,6 +3,17 @@
 
     <string name="button_placeholder">Кнопка</string>
 
+    <string name="movie_title_behemoth">Бегемот</string>
+    <string name="movie_title_dune3">Дюна 3</string>
+    <string name="movie_title_jumanji">Джуманджи</string>
+    <string name="movie_title_river">Река</string>
+    <string name="movie_title_agent_007_notimetodie">Агент 007. Нет времени умирать</string>
+    <string name="movie_title_agent_007_dr_no">Агент 007. Доктор Нет</string>
+    <string name="movie_title_agent_007_goldeneye">Агент 007. Золотой глаз</string>
+    <string name="movie_title_agent_007_octopussy">Агент 007. Осьминожка</string>
+    <string name="movie_title_project_hail_merry">Проект "Аве Мария</string>
+    <string name="movie_title_odyssey">Одиссея</string>
+
     <string name="behemoth_poster_description">Постер фильма "Бегемот"</string>
     <string name="dune3_poster_description">Постер фильма "Дюна 3"</string>
     <string name="jumanji_poster_description">Постер фильма "Джуманджи"</string>

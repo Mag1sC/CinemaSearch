@@ -3,18 +3,30 @@
     <string name="app_name">Cinema Search</string>
     <string name="button_placeholder">Button</string>
 
+    <string name="movie_title_behemoth">Behemoth</string>
+    <string name="movie_title_dune3">Dune 3</string>
+    <string name="movie_title_jumanji">Jumanji</string>
+    <string name="movie_title_river">River</string>
+    <string name="movie_title_agent_007_notimetodie">Agent 007. No time to die</string>
+    <string name="movie_title_agent_007_dr_no">Agent 007. Dr.No</string>
+    <string name="movie_title_agent_007_goldeneye">Agent 007. Goldeneye</string>
+    <string name="movie_title_agent_007_octopussy">Agent 007. Octopussy</string>
+    <string name="movie_title_project_hail_merry">Project "Hail Marry</string>
+    <string name="movie_title_odyssey">Odyssey</string>
+
     <string name="behemoth_poster_description">Poster for the film "Behemoth"</string>
     <string name="dune3_poster_description">Poster for the film "Dune 3"</string>
     <string name="jumanji_poster_description">Poster for the film "Jumanji"</string>
     <string name="river_poster_description">Poster for the film "River"</string>
-    <string name="info_posters_source">The posters are taken from the resource https://www.movieposters.com/</string>
     <string name="agent_007_notimetodie_poster_description">Poster for the film "Agent 007. No time to die"</string>
     <string name="agent_007_dr_no_poster_description">Poster for the film "Agent 007. Dr.No"</string>
     <string name="agent_007_goldeneye_poster_description">Poster for the film "Agent 007. Goldeneye"</string>
     <string name="agent_007_octopussy_poster_description">Poster for the film "Agent 007. Octopussy"</string>
     <string name="project_hail_merry_poster_description">Poster for the film "Project "Hail Marry"</string>
     <string name="odyssey_poster_description">Poster for the film "The Odyssey"</string>
-    
+
+    <string name="info_posters_source">The posters are taken from the resource https://www.movieposters.com/</string>
+
     <string name="button_feed">FEED</string>
     <string name="button_my_movies">MY MOVIES</string>
     <string name="button_recommendations">RECOMMENDATIONS</string>
