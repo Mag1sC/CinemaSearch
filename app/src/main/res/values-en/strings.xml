@@ -11,8 +11,19 @@
     <string name="movie_title_agent_007_dr_no">Agent 007. Dr.No</string>
     <string name="movie_title_agent_007_goldeneye">Agent 007. Goldeneye</string>
     <string name="movie_title_agent_007_octopussy">Agent 007. Octopussy</string>
-    <string name="movie_title_project_hail_merry">Project "Hail Marry</string>
+    <string name="movie_title_project_hail_merry">Project "Hail Marry"</string>
     <string name="movie_title_odyssey">Odyssey</string>
+
+    <string name="movie_description_behemoth">A cellist returns to his hometown of Los Angeles and faces family troubles while an orchestra records a film score.</string>
+    <string name="movie_description_dune3">Paul Atreides rules as emperor, while a holy war fought in his name spreads across the galaxy.</string>
+    <string name="movie_description_jumanji">An old board game pulls its players into a dangerous jungle world where the only way out is to finish the game.</string>
+    <string name="movie_description_river">Three siblings get stranded in a boat on a river and are stalked by a faceless killer.</string>
+    <string name="movie_description_agent_007_notimetodie">Bond has left active service, but an old friend asks for help to rescue a kidnapped scientist and stop a dangerous villain.</string>
+    <string name="movie_description_agent_007_dr_no">Bond investigates a colleague\'s disappearance in Jamaica and uncovers Dr. No\'s plot to sabotage rocket launches.</string>
+    <string name="movie_description_agent_007_goldeneye">Bond faces a former agent who plans to use the secret satellite weapon GoldenEye.</string>
+    <string name="movie_description_agent_007_octopussy">While investigating a fake Fabergé egg, Bond uncovers a rogue general\'s plan to detonate a nuclear bomb at a US air base.</string>
+    <string name="movie_description_project_hail_merry">An astronaut wakes up alone on a spaceship with no memory and must save Earth with the help of an unexpected ally.</string>
+    <string name="movie_description_odyssey">After the Trojan War, Odysseus spends ten years trying to return home to Ithaca, facing angry gods and monsters.</string>
 
     <string name="behemoth_poster_description">Poster for the film "Behemoth"</string>
     <string name="dune3_poster_description">Poster for the film "Dune 3"</string>
