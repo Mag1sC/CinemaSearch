@@ -130,7 +130,7 @@
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_notimetodie"
+                android:contentDescription="@string/agent_007_notimetodie_poster_description"
                 android:scaleType="centerCrop"
                 android:src="@drawable/poster_notimetodie" />
 
@@ -150,7 +150,7 @@
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_dr_no"
+                android:contentDescription="@string/agent_007_dr_no_poster_description"
                 android:scaleType="centerCrop"
                 android:src="@drawable/poster_dr_no_mpw" />
 
@@ -170,7 +170,7 @@
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_goldeneye"
+                android:contentDescription="@string/agent_007_goldeneye_poster_description"
                 android:scaleType="centerCrop"
                 android:src="@drawable/poster_goldeneye_mpw" />
 
@@ -190,7 +190,7 @@
             <ImageView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_octopussy"
+                android:contentDescription="@string/agent_007_octopussy_poster_description"
                 android:scaleType="centerCrop"
                 android:src="@drawable/poster_octopussy_mpw" />
 
