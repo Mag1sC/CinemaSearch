@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/color_app_background"
-    tools:context=".MainActivity">
+    tools:context=".main_screen.MainActivity">
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline_posters_bar"
@@ -34,7 +34,7 @@
         android:layout_marginHorizontal="10dp"
         android:layout_marginTop="4dp"
         android:clickable="true"
-        android:stateListAnimator="@animator/animator_state_poster"
+        android:stateListAnimator="@animator/animator_state_movie_card"
         app:cardCornerRadius="@dimen/card_view_corner_radius"
         app:cardElevation="2dp"
         app:layout_constraintBottom_toTopOf="@id/guideline_posters_bar"
