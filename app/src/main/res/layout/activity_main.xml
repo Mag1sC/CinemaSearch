@@ -25,7 +25,7 @@
         app:menu="@menu/menu_top_bar"
         app:title="@string/app_name"
         app:titleTextAppearance="@style/TextAppearance.MdcTypographyStyles.Headline5"
-        app:titleTextColor="@color/color_accent" />
+        app:titleTextColor="@color/color_on_navigation_bars" />
 
     <androidx.cardview.widget.CardView
         android:id="@+id/posters_bar"
@@ -118,8 +118,8 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:background="@color/color_navigation_bars"
-        app:itemIconTint="@color/color_accent"
-        app:itemTextColor="@color/color_accent"
+        app:itemIconTint="@color/color_on_navigation_bars"
+        app:itemTextColor="@color/color_on_navigation_bars"
         app:labelVisibilityMode="labeled"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

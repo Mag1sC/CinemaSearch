@@ -25,15 +25,15 @@
         app:menu="@menu/menu_top_bar"
         app:title="@string/app_name"
         app:titleTextAppearance="@style/TextAppearance.MdcTypographyStyles.Headline5"
-        app:titleTextColor="@color/color_accent" />
+        app:titleTextColor="@color/color_on_navigation_bars" />
 
     <com.google.android.material.navigationrail.NavigationRailView
         android:id="@+id/bottom_nav"
         android:layout_width="wrap_content"
         android:layout_height="0dp"
         android:background="@color/color_navigation_bars"
-        app:itemIconTint="@color/color_accent"
-        app:itemTextColor="@color/color_accent"
+        app:itemIconTint="@color/color_on_navigation_bars"
+        app:itemTextColor="@color/color_on_navigation_bars"
         app:labelVisibilityMode="labeled"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"

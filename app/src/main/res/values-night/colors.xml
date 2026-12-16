@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="color_regular_text">#E0DCDC</color>
-    <color name="color_app_background">#333131</color>
-    <color name="color_navigation_bars">#400924</color>
-    <color name="color_accent">#E7E2E2</color>
-    <color name="color_on_accent_background">#5B0431</color>
+    <color name="color_regular_text">#E8E1E4</color>
+    <color name="color_app_background">#1F1B1D</color>
+    <color name="color_navigation_bars">#4A0E2B</color>
+    <color name="color_on_navigation_bars">#EBDFE5</color>
+    <color name="color_on_accent_background">#4A0A29</color>
 </resources>
