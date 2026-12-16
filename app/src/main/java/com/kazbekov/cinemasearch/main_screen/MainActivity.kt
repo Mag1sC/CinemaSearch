@@ -1,4 +1,4 @@
-package com.kazbekov.cinemasearch
+package com.kazbekov.cinemasearch.main_screen
 
 import android.content.res.Configuration
 import android.graphics.Color
@@ -12,14 +12,20 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.doOnLayout
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.navigation.NavigationBarView
+import com.kazbekov.cinemasearch.R
+import com.kazbekov.cinemasearch.util.getMoviesSample
 import com.kazbekov.cinemasearch.databinding.ActivityMainBinding
+import com.kazbekov.cinemasearch.main_screen.list.MovieListAdapter
+import com.kazbekov.cinemasearch.main_screen.list.TopSpacingDecoration
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
+    private var movieListAdapter: MovieListAdapter? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        // Пока приложение не имеет настройки темы, для светлой и темной устанавливается один и тот же цвет
+
         val systemBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
         enableEdgeToEdge(
             statusBarStyle = systemBarStyle,
@@ -31,8 +37,9 @@ class MainActivity : AppCompatActivity() {
 
         setContentView(binding.root)
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
-            val systemBars =
-                insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            val systemBars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+            )
 
             binding.topNav.setPadding(0, systemBars.top, 0, 0)
             if (resources.configuration.orientation == Configuration.ORIENTATION_PORTRAIT) {
@@ -52,6 +59,8 @@ class MainActivity : AppCompatActivity() {
             // Вызываем в doOnLayout так как нам нужны рассчитанные значения view
             animateTopPostersBar()
         }
+
+        initMovieList()
     }
 
     private fun setOnMenuItemClickListeners() {
@@ -87,6 +96,28 @@ class MainActivity : AppCompatActivity() {
 
             else -> false
         }
+
+    private fun initMovieList() {
+        movieListAdapter = MovieListAdapter(::provideMovieClick)
+        binding.rvMovieList.apply {
+            adapter = movieListAdapter
+            layoutManager = LinearLayoutManager(
+                context,
+                LinearLayoutManager.VERTICAL,
+                false
+            )
+            addItemDecoration(TopSpacingDecoration())
+            setHasFixedSize(true)
+        }
+        movieListAdapter?.setItems(getMoviesSample())
+    }
+
+    /**
+     * Метод обработки клика по карточке фильма
+     * */
+    private fun provideMovieClick(index: Int) {
+        //TODO
+    }
 
     /**
      * Анимирует появление верхнего постер бара при создании экрана
