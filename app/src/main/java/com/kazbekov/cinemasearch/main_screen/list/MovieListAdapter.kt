@@ -18,7 +18,6 @@ class MovieListAdapter(
         parent: ViewGroup,
         viewType: Int
     ): MovieViewHolder {
-        Logger.debug("onCreateViewHolder")
         val itemBinding = ItemMovieBinding.inflate(
             LayoutInflater.from(parent.context),
             parent,
@@ -32,33 +31,26 @@ class MovieListAdapter(
         holder: MovieViewHolder,
         position: Int
     ) {
-        Logger.debug("onBindViewHolder")
         holder.onBind(items[position])
     }
 
     override fun getItemCount() = items.size
 
-    /**
-     * Возвращает объект Movie по индексу. Если индекс выходит на пределы dataset, возвращает
-     * null
-     * */
+    fun getItems(): List<Movie> {
+        return items.toList()
+    }
+
     fun getItem(index: Int): Movie? {
         if (index !in items.indices) return null
 
         return items[index]
     }
 
-    /**
-     * Добавляет новый фильм в конец списка
-     * */
     fun addItem(movie: Movie) {
         items.add(movie)
         notifyItemInserted(items.size - 1)
     }
 
-    /**
-     * Добавляет новый фильм в произвольную позицию списка
-     * */
     fun addItem(movie: Movie, index: Int) {
         items.add(index, movie)
         notifyItemInserted(index)
