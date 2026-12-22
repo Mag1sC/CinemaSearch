@@ -2,10 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFF</color>
+    <color name="transparent">#00FFFFFF</color>
 
-    <color name="color_regular_text">#1D1D1D</color>
-    <color name="color_app_background">#E7E1E1</color>
-    <color name="color_navigation_bars">#801147</color>
-    <color name="color_accent">#E0DCDC</color>
+    <color name="color_regular_text">#211A1D</color>
+    <color name="color_app_background">#EFE9EA</color>
+    <color name="color_primary">#801147</color>
+    <color name="color_on_primary">#E0DCDC</color>
     <color name="color_on_accent_background">#3E0220</color>
 </resources>

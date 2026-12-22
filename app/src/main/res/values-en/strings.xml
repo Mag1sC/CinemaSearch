@@ -3,18 +3,56 @@
     <string name="app_name">Cinema Search</string>
     <string name="button_placeholder">Button</string>
 
+    <string name="movie_title_behemoth">Behemoth</string>
+    <string name="movie_title_dune3">Dune 3</string>
+    <string name="movie_title_jumanji">Jumanji</string>
+    <string name="movie_title_river">River</string>
+    <string name="movie_title_agent_007_notimetodie">Agent 007. No time to die</string>
+    <string name="movie_title_agent_007_dr_no">Agent 007. Dr.No</string>
+    <string name="movie_title_agent_007_goldeneye">Agent 007. Goldeneye</string>
+    <string name="movie_title_agent_007_octopussy">Agent 007. Octopussy</string>
+    <string name="movie_title_project_hail_merry">Project "Hail Marry"</string>
+    <string name="movie_title_odyssey">Odyssey</string>
+
+    <string name="movie_description_behemoth">A cellist returns to his hometown of Los Angeles and faces family troubles while an orchestra records a film score.</string>
+    <string name="movie_description_dune3">Paul Atreides rules as emperor, while a holy war fought in his name spreads across the galaxy.</string>
+    <string name="movie_description_jumanji">An old board game pulls its players into a dangerous jungle world where the only way out is to finish the game.</string>
+    <string name="movie_description_river">Three siblings get stranded in a boat on a river and are stalked by a faceless killer.</string>
+    <string name="movie_description_agent_007_notimetodie">Bond has left active service, but an old friend asks for help to rescue a kidnapped scientist and stop a dangerous villain.</string>
+    <string name="movie_description_agent_007_dr_no">Bond investigates a colleague\'s disappearance in Jamaica and uncovers Dr. No\'s plot to sabotage rocket launches.</string>
+    <string name="movie_description_agent_007_goldeneye">Bond faces a former agent who plans to use the secret satellite weapon GoldenEye.</string>
+    <string name="movie_description_agent_007_octopussy">While investigating a fake Fabergé egg, Bond uncovers a rogue general\'s plan to detonate a nuclear bomb at a US air base.</string>
+    <string name="movie_description_project_hail_merry">An astronaut wakes up alone on a spaceship with no memory and must save Earth with the help of an unexpected ally.</string>
+    <string name="movie_description_odyssey">After the Trojan War, Odysseus spends ten years trying to return home to Ithaca, facing angry gods and monsters.</string>
+
+    <string name="movie_description_large_behemoth">A talented cellist returns to his hometown of Los Angeles to take part in recording the score for a large-scale film. As the orchestra rehearses and works through the music, old family conflicts and unspoken grudges come to the surface. He faces a difficult choice between his career, his art, and the loved ones he has kept his distance from for so long.</string>
+    <string name="movie_description_large_dune3">Paul Atreides sits on the imperial throne, but power brings him no peace. The holy war launched in his name sweeps across the galaxy and claims billions of lives. Conspirators scheme, old enemies unite against him, and those closest to him begin to doubt the path he has chosen. Paul can see the future, but he cannot change it without losing himself.</string>
+    <string name="movie_description_large_jumanji">An old board game accidentally falls into the hands of new players and instantly pulls them into a dangerous jungle world. At every turn, the heroes face wild animals, treacherous traps, and insane challenges. The rules are simple: to return home, they must reach the end of the game. But to survive, they will have to learn to trust each other and work as a team.</string>
+    <string name="movie_description_large_river">Three siblings set out on a river trip, but their boat suddenly gets stuck far from the shore. There is nothing around but water and silence, and no help in sight. Soon it becomes clear that they are not alone: a faceless killer begins to hunt them. Trapped, the heroes must survive, keep from panicking, and find a way to escape.</string>
+    <string name="movie_description_large_agent_007_notimetodie">James Bond has left the service and is enjoying a quiet life in Jamaica. But his peaceful retirement ends when an old friend from the CIA asks for help: a scientist has been kidnapped, and a dangerous technology has fallen into the hands of a villain. The mission turns out to be far more complicated and personal than it seemed. Bond must stop a mysterious adversary whose plans threaten millions of people.</string>
+    <string name="movie_description_large_agent_007_dr_no">Agent 007 travels to Jamaica to investigate the mysterious disappearance of a fellow British agent. The trail leads to an island owned by the enigmatic Dr. No. It turns out that he is sabotaging American rocket launches, and a sinister organization stands behind his actions. Bond makes his way through dangerous traps and meets the brave Honey Ryder in order to stop a mad scheme.</string>
+    <string name="movie_description_large_agent_007_goldeneye">Bond confronts a former colleague who was believed to be dead. Now he plans to use the secret space weapon GoldenEye, capable of disabling all electronics across a chosen area. To prevent a catastrophe, 007 must travel through Russia and the Caribbean. He is aided by a talented programmer, Natalya Simonova.</string>
+    <string name="movie_description_large_agent_007_octopussy">While investigating the murder of a colleague and a forged Fabergé egg, Bond uncovers a dangerous smuggling operation. His path takes him through India and Germany, where he encounters the mysterious Octopussy and her circus. Gradually, the agent exposes the insane plan of a Soviet general who wants to detonate a nuclear bomb at an American base and start a major war.</string>
+    <string name="movie_description_large_project_hail_merry">An astronaut wakes up aboard a spaceship with no memory of who he is or what his mission was. Gradually he realizes that he is billions of kilometers from home and that the fate of Earth depends on him alone. To save humanity, he must solve the mystery of the dying Sun. Unexpectedly, help comes from an ally he least expected to meet in space.</string>
+    <string name="movie_description_large_odyssey">After the end of the Trojan War, Odysseus, king of Ithaca, sets out for home, but the wrath of the gods turns the journey into a ten-year ordeal. He must face monsters, treacherous sorceresses, and deadly temptations, losing his ships and companions along the way. Meanwhile, back home, the faithful Penelope and their son Telemachus keep waiting for his return while arrogant suitors besiege Ithaca.</string>
+
     <string name="behemoth_poster_description">Poster for the film "Behemoth"</string>
     <string name="dune3_poster_description">Poster for the film "Dune 3"</string>
     <string name="jumanji_poster_description">Poster for the film "Jumanji"</string>
     <string name="river_poster_description">Poster for the film "River"</string>
+    <string name="agent_007_notimetodie_poster_description">Poster for the film "Agent 007. No time to die"</string>
+    <string name="agent_007_dr_no_poster_description">Poster for the film "Agent 007. Dr.No"</string>
+    <string name="agent_007_goldeneye_poster_description">Poster for the film "Agent 007. Goldeneye"</string>
+    <string name="agent_007_octopussy_poster_description">Poster for the film "Agent 007. Octopussy"</string>
+    <string name="project_hail_merry_poster_description">Poster for the film "Project "Hail Marry"</string>
+    <string name="odyssey_poster_description">Poster for the film "The Odyssey"</string>
+
     <string name="info_posters_source">The posters are taken from the resource https://www.movieposters.com/</string>
-    <string name="agent_007_notimetodie">Poster for the film "Agent 007. No time to die"</string>
-    <string name="agent_007_dr_no">Poster for the film "Agent 007. Dr.No"</string>
-    <string name="agent_007_goldeneye">Poster for the film "Agent 007. Goldeneye"</string>
-    <string name="agent_007_octopussy">Poster for the film "Agent 007. Octopussy"</string>
-    
+
     <string name="button_feed">FEED</string>
     <string name="button_my_movies">MY MOVIES</string>
     <string name="button_recommendations">RECOMMENDATIONS</string>
     <string name="button_settings">SETTINGS</string>
+
+    <string name="snackbar_on_share">Plug for action "share"</string>
 </resources>

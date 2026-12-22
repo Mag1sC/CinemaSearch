@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/color_app_background"
-    tools:context=".MainActivity">
+    tools:context=".main_screen.MainActivity">
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline_posters_bar"
@@ -18,22 +18,22 @@
         android:id="@+id/top_nav"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="@color/color_navigation_bars"
+        android:background="@color/color_primary"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:menu="@menu/menu_top_bar"
         app:title="@string/app_name"
         app:titleTextAppearance="@style/TextAppearance.MdcTypographyStyles.Headline5"
-        app:titleTextColor="@color/color_accent" />
+        app:titleTextColor="@color/color_on_primary" />
 
     <com.google.android.material.navigationrail.NavigationRailView
         android:id="@+id/bottom_nav"
         android:layout_width="wrap_content"
         android:layout_height="0dp"
-        android:background="@color/color_navigation_bars"
-        app:itemIconTint="@color/color_accent"
-        app:itemTextColor="@color/color_accent"
+        android:background="@color/color_primary"
+        app:itemIconTint="@color/color_on_primary"
+        app:itemTextColor="@color/color_on_primary"
         app:labelVisibilityMode="labeled"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -48,7 +48,7 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="10dp"
         android:clickable="true"
-        app:cardCornerRadius="10dp"
+        app:cardCornerRadius="@dimen/card_view_corner_radius"
         app:cardElevation="2dp"
         app:layout_constraintBottom_toTopOf="@id/tv_poster_source"
         app:layout_constraintEnd_toStartOf="@id/guideline_posters_bar"
@@ -118,99 +118,15 @@
         app:layout_constraintStart_toStartOf="@id/posters_bar"
         app:layout_constraintTop_toBottomOf="@id/posters_bar" />
 
-    <GridLayout
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_movie_list"
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_margin="16dp"
-        android:columnCount="2"
-        android:layoutAnimation="@anim/layout_anim_posters"
-        android:rowCount="2"
-        android:useDefaultMargins="true"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@id/guideline_posters_bar"
-        app:layout_constraintTop_toBottomOf="@id/top_nav">
-
-        <androidx.cardview.widget.CardView
-            android:id="@+id/cv_agent1"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_rowWeight="1"
-            android:layout_columnWeight="1"
-            android:clickable="true"
-            android:stateListAnimator="@animator/animator_state_poster"
-            app:cardCornerRadius="10dp"
-            app:cardElevation="2dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_notimetodie"
-                android:scaleType="fitXY"
-                android:src="@drawable/poster_notimetodie" />
-
-        </androidx.cardview.widget.CardView>
-
-        <androidx.cardview.widget.CardView
-            android:id="@+id/cv_agent2"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_rowWeight="1"
-            android:layout_columnWeight="1"
-            android:clickable="true"
-            android:stateListAnimator="@animator/animator_state_poster"
-            app:cardCornerRadius="10dp"
-            app:cardElevation="2dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_dr_no"
-                android:scaleType="fitXY"
-                android:src="@drawable/poster_dr_no_mpw" />
-
-        </androidx.cardview.widget.CardView>
-
-        <androidx.cardview.widget.CardView
-            android:id="@+id/cv_agent3"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_rowWeight="1"
-            android:layout_columnWeight="1"
-            android:clickable="true"
-            android:stateListAnimator="@animator/animator_state_poster"
-            app:cardCornerRadius="10dp"
-            app:cardElevation="2dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_goldeneye"
-                android:scaleType="fitXY"
-                android:src="@drawable/poster_goldeneye_mpw" />
-
-        </androidx.cardview.widget.CardView>
-
-        <androidx.cardview.widget.CardView
-            android:id="@+id/cv_agent4"
-            android:layout_width="0dp"
-            android:layout_height="0dp"
-            android:layout_rowWeight="1"
-            android:layout_columnWeight="1"
-            android:clickable="true"
-            android:stateListAnimator="@animator/animator_state_poster"
-            app:cardCornerRadius="10dp"
-            app:cardElevation="2dp">
-
-            <ImageView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="@string/agent_007_octopussy"
-                android:scaleType="fitXY"
-                android:src="@drawable/poster_octopussy_mpw" />
-
-        </androidx.cardview.widget.CardView>
-
-    </GridLayout>
+        app:layout_constraintTop_toBottomOf="@id/top_nav"
+        tools:listitem="@layout/item_movie" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

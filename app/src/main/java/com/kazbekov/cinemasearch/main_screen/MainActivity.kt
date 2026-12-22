@@ -1,25 +1,39 @@
-package com.kazbekov.cinemasearch
+package com.kazbekov.cinemasearch.main_screen
 
+import android.content.Intent
 import android.content.res.Configuration
 import android.graphics.Color
+import android.os.Build
 import android.os.Bundle
+import android.os.PersistableBundle
 import android.view.MenuItem
 import android.view.animation.OvershootInterpolator
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.os.BundleCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.doOnLayout
+import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.navigation.NavigationBarView
+import com.kazbekov.cinemasearch.R
+import com.kazbekov.cinemasearch.data.Movie
+import com.kazbekov.cinemasearch.data.MoviesWrapper
+import com.kazbekov.cinemasearch.util.getMoviesSample
 import com.kazbekov.cinemasearch.databinding.ActivityMainBinding
+import com.kazbekov.cinemasearch.detail_screen.MovieDetailActivity
+import com.kazbekov.cinemasearch.main_screen.list.MovieListAdapter
+import com.kazbekov.cinemasearch.main_screen.list.TopSpacingDecoration
+import com.kazbekov.cinemasearch.util.Logger
 
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
+    private lateinit var movieListAdapter: MovieListAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        // Пока приложение не имеет настройки темы, для светлой и темной устанавливается один и тот же цвет
+
         val systemBarStyle = SystemBarStyle.dark(Color.TRANSPARENT)
         enableEdgeToEdge(
             statusBarStyle = systemBarStyle,
@@ -31,8 +45,9 @@ class MainActivity : AppCompatActivity() {
 
         setContentView(binding.root)
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
-            val systemBars =
-                insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            val systemBars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+            )
 
             binding.topNav.setPadding(0, systemBars.top, 0, 0)
             if (resources.configuration.orientation == Configuration.ORIENTATION_PORTRAIT) {
@@ -52,6 +67,15 @@ class MainActivity : AppCompatActivity() {
             // Вызываем в doOnLayout так как нам нужны рассчитанные значения view
             animateTopPostersBar()
         }
+
+        initMovieList(savedInstanceState)
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+
+        // Сохраняем сгенерированный при первом запуске dataset
+        outState.putParcelable(KEY_ADAPTER_DATASET, MoviesWrapper(movieListAdapter.getItems()))
     }
 
     private fun setOnMenuItemClickListeners() {
@@ -88,6 +112,44 @@ class MainActivity : AppCompatActivity() {
             else -> false
         }
 
+    private fun initMovieList(savedInstanceState: Bundle?) {
+        movieListAdapter = MovieListAdapter(::provideMovieClick)
+        binding.rvMovieList.apply {
+            adapter = movieListAdapter
+            layoutManager = LinearLayoutManager(
+                context,
+                LinearLayoutManager.VERTICAL,
+                false
+            )
+            addItemDecoration(TopSpacingDecoration())
+            setHasFixedSize(true)
+        }
+
+        val items: List<Movie>? = savedInstanceState?.let {
+            BundleCompat.getParcelable(
+                it,
+                KEY_ADAPTER_DATASET,
+                MoviesWrapper::class.java
+            )?.movies
+        }
+
+        movieListAdapter.setItems(items ?: getMoviesSample())
+    }
+
+    /**
+     * Метод обработки клика по карточке фильма
+     * */
+    private fun provideMovieClick(index: Int) {
+        movieListAdapter.getItem(index)?.let {
+            val intent = Intent(this@MainActivity, MovieDetailActivity::class.java).apply {
+                putExtras(
+                    Bundle().apply { putParcelable(MovieDetailActivity.EXTRA_MOVIE, it) }
+                )
+            }
+            startActivity(intent)
+        }
+    }
+
     /**
      * Анимирует появление верхнего постер бара при создании экрана
      * */
@@ -119,5 +181,9 @@ class MainActivity : AppCompatActivity() {
 
     private fun makeToast(stringRes: Int) {
         makeToast(resources.getString(stringRes))
+    }
+
+    companion object {
+        private const val KEY_ADAPTER_DATASET = "key.adapter.dataset"
     }
 }
